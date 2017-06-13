@@ -1,0 +1,23 @@
+# TODO List
+
+## In Progress
+
+1. Supporting COUNT(distinct *)
+    1. Add universal samplers: By default, universe samples are built for top-ten high-cardinality columns.
+    1. Currently working on using stratified samples for count-distinct.
+    1. If no appropriate samples are available, Verdict will use native HLL.
+1. Supporting Kerberos
+    1. Kerberos JDBC connection confirmed; will add this shortly.
+1. Supporting Spark SQL, Druid
+
+## Future
+
+1. Supporting SSL (for non-Kerberos)
+1. Making confidence interval estimates analytic
+1. Supporting IN (subquery) correctly
+
+## Finished
+
+1. Adding confidence intervals by Bootstrapping: I have pushed updates into dev repo; I will merge this into the main repository along with count-distinct feature.
+
+
