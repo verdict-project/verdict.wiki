@@ -9,6 +9,7 @@
 1. Supporting Kerberos
     1. Kerberos JDBC connection confirmed; will add this shortly.
 1. Supporting Spark SQL, Druid
+1. Suggesting samples after analyzing query logs
 
 ## Future
 
