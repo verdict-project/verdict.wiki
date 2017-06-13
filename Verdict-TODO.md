@@ -4,8 +4,8 @@
 
 1. Supporting COUNT(distinct *)
     1. Add universal samplers: By default, universe samples are built for top-ten high-cardinality columns.
-    1. Currently working on using stratified samples for count-distinct.
-    1. If no appropriate samples are available, Verdict will use native HLL.
+    1. Currently working on using stratified samples for low-cardinality columns.
+    1. If no appropriate samples are available, Verdict will use native HLL provided by Impala, Spark SQL, etc.
 1. Supporting Kerberos
     1. Kerberos JDBC connection confirmed; will add this shortly.
 1. Supporting Spark SQL, Druid
