@@ -12,7 +12,7 @@ mvn clean test
 This command generates two jar files: the one *with* dependencies and the other *without* dependencies. The first one can be used as a standalone JDBC driver.
 
 ```bash
-mvn -DskipTests -DpackagePhase=true clean package
+mvn -DskipTests -DtestPhase=false -DpackagePhase=true clean package
 ```
 
 
@@ -21,7 +21,7 @@ mvn -DskipTests -DpackagePhase=true clean package
 This command deploys the packaged jar (without dependencies) to the sonatype repository, which is then released to the maven central repository. This command will also deploy Java source and Javadoc.
 
 ```bash
-mvn -DskipTests -DdeployPhase=true clean deploy
+mvn -DskipTests -DtestPhase=false -DdeployPhase=true clean deploy
 
 ```
 
