@@ -1,19 +1,21 @@
-## Package
+## Run Tests
 
 ```bash
-mvn -DskipTests -Dwith-dependencies=true package
+mvn clean test
 ```
 
 
-## Run Tests
+## Package
 
-
-## Run Tests with Private-resources
+```bash
+mvn -DskipTests -DpackagePhase=true clean package
+```
 
 
 ## Deploy
 
 ```bash
+mvn -DskipTests -DdeployPhase=true clean deploy
 
 ```
 
