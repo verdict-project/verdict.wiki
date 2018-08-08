@@ -22,7 +22,12 @@ This command deploys the packaged jar (without dependencies) to the sonatype rep
 
 ```bash
 mvn -DskipTests -DtestPhase=false -DdeployPhase=true clean deploy
+```
 
+## Local Install
+
+```bash
+mvn -DskipTests -DtestPhase=false -DdeployPhase=true clean install
 ```
 
 # How variables affect profiles
