@@ -27,7 +27,7 @@ mvn -DskipTests -DtestPhase=false -DdeployPhase=true clean deploy
 ## Local Install
 
 ```bash
-mvn -DskipTests -DtestPhase=false -DdeployPhase=true clean install
+mvn -DskipTests -DtestPhase=false -DdeployPhase=false clean install
 ```
 
 # How variables affect profiles
