@@ -53,7 +53,7 @@ Install miniconda or anaconda from https://conda.io/docs/user-guide/install/linu
 Install some test dependencies
 
 ```bash
-pip install pymysql prestodb
+pip install pymysql presto-python-client
 ```
 
 
