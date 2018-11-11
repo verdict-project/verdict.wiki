@@ -46,6 +46,19 @@ The variable names are in the header row. The profile IDs are in the first colum
 
 # PyVerdict
 
+## Development
+
+Install miniconda or anaconda from https://conda.io/docs/user-guide/install/linux.html
+
+Install some test dependencies
+
+```bash
+pip install pymysql prestodb
+```
+
+
+## Deploy
+
 See [this page](https://packaging.python.org/tutorials/packaging-projects/) for general instructions.
 
 Some requirements.
