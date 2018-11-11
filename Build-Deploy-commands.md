@@ -54,7 +54,7 @@ Install some test dependencies. The first line is needed for `presto-python-clie
 
 ```bash
 sudo apt-get install libkrb5-dev
-pip install pymysql presto-python-client
+pip install PyMySQL presto-python-client
 ```
 
 
