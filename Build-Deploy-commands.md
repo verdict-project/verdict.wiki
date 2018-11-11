@@ -50,14 +50,10 @@ The variable names are in the header row. The profile IDs are in the first colum
 
 Install miniconda or anaconda from https://conda.io/docs/user-guide/install/linux.html
 
-Install some test dependencies
+Install some test dependencies. The first line is needed for `presto-python-client`.
 
-Required for installing `presto-python-client`
 ```bash
 sudo apt-get install libkrb5-dev
-```
-
-```bash
 pip install pymysql presto-python-client
 ```
 
