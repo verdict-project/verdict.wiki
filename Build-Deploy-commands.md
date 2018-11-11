@@ -52,6 +52,11 @@ Install miniconda or anaconda from https://conda.io/docs/user-guide/install/linu
 
 Install some test dependencies
 
+Required for installing `presto-python-client`
+```bash
+sudo apt-get install libkrb5-dev
+```
+
 ```bash
 pip install pymysql presto-python-client
 ```
