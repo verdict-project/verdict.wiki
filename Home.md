@@ -10,5 +10,5 @@ https://github.com/mozafari/verdictdb/wiki/Supported-databases
 
 # Building, Packaging, and Deploying
 
-https://github.com/mozafari/verdictdb/wiki/Build-commands
+https://github.com/mozafari/verdictdb/wiki/Build-Deploy-commands
 
